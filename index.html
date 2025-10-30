@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#007bff">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>釣果記録アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎣 釣果記録</h1>
+  <form id="catch-form">
+    <input type="text" id="fish-type" placeholder="魚の種類" required>
+    <input type="number" id="fish-size" placeholder="サイズ (cm)" required>
+    <input type="date" id="catch-date" required>
+    <textarea id="note" placeholder="エサ・メモなど"></textarea>
+    <input type="file" id="photo" accept="image/*">
+    <button type="submit">記録する</button>
+  </form>
+
+  <h2>🗃️ 記録一覧</h2>
+  <div id="catch-list"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

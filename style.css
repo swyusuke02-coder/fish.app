@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  padding: 1rem;
+  background: #f0f8ff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input, textarea, button {
+  font-size: 1rem;
+  padding: 10px;
+}
+
+#catch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.catch-item {
+  border: 1px solid #ccc;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+}
